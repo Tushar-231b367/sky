@@ -2,5 +2,9 @@
 
 
 
-the sky is blue 
+the sky is blue
+
+
+
+Blue is a color 
 
